@@ -1,4 +1,20 @@
-# Antigravity 中文解读 Skill (`/ui-zh`)
+# Antigravity 悬停助手
+
+## 安装 `/ui-zh`
+
+在 macOS 终端运行以下两行即可把 Skill 安装到 Antigravity 的全局技能目录。需要 Git，独立查词命令使用 Python 3。
+
+```sh
+mkdir -p "$HOME/.gemini/config/skills"
+git clone https://github.com/shiyuxuan1116-dev/reaction-translator.git "$HOME/.gemini/config/skills/ui-zh"
+```
+
+打开 Antigravity 的新对话，输入 `/ui-zh`，附上界面截图或粘贴按钮英文。回复显示在聊天窗口。如需更新，在终端运行 `git -C "$HOME/.gemini/config/skills/ui-zh" pull --ff-only`。
+
+本项目随附 qqxpee 的 5,080 条英简界面词条。这是开源社区词库，安装后保存在本机，与 macOS 自带的「词典」应用无关。本地查词无需 API Key；截图解读使用当前 Antigravity 模型，受账号、网络及模型额度影响。单凭截图不能确认用途的图标会标为待确认。
+
+[上游词典版本](https://github.com/qqxpee/antigravity2-cn/tree/a28dbbb41f7a0b916db6886754c68c4636272ff1) · [Google 的 Skill 安装与调用说明](https://antigravity.google/docs/skills)
+
 
 > **原生无侵入、零封控隐患的 Antigravity 界面与图标中文解读扩展。**  
 > 保留 Google 原生签名与自动更新机制，绝不修改 macOS 系统地区与 Google 账号国家区域；采用本机离线词库，无需外部 Token 与许可证，客户端升级无需重复安装。
